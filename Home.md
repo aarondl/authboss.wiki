@@ -1,7 +1,8 @@
 # Integration With Framework
 ## Gin-Gonic
 Following example is work in progress, and it may not be the best practice, but it's just working!
-To test it, replace the content in authboss-sample/[blog.go](https://github.com/go-authboss/authboss-sample/blob/master/blog.go)
+To test it, replace the content in authboss-sample/[blog.go](https://github.com/go-authboss/authboss-sample/blob/master/blog.go) with the following. Then `go build` and run it
+
 ```go
 package main
 
