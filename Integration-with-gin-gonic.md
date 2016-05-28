@@ -157,6 +157,9 @@ func main()  {
 
 </body>
 </html>
+{{define "pagetitle"}}{{end}}
+{{define "yield"}}{{end}}
+{{define "authboss"}}{{end}}
 ```
 
 - header.tmpl
@@ -206,4 +209,14 @@ func main()  {
 	</nav>
 
 {{end}}
+```
+
+- index.tmpl
+```HTMLBars
+{{ template "header" .}}
+
+<h1>This is Authboss Home</h1>
+
+</body>
+</html>
 ```
