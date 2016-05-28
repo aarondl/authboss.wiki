@@ -2,8 +2,9 @@
 ## Gin-Gonic
 Following example is work in progress, and it may not be the best practice, but it's just working!
 To build it:
-* replace the content in authboss-sample/[blog.go](https://github.com/go-authboss/authboss-sample/blob/master/blog.go) with the following. Then `go build` and run it
+* replace the content in authboss-sample/[blog.go](https://github.com/go-authboss/authboss-sample/blob/master/blog.go) with the following. 
 * create a folder resources/views/gin-gonic and put your header.tmpl, footer.tmpl, layout.tmpl etc here
+Then `go build` and run it
 
 ```go
 package main
@@ -147,7 +148,7 @@ func main()  {
 }
 ```
 - authboss.tmpl
-```gohtml
+```HTMLBars
 {{template "header" .}}
 
 	{{with .flash_success}}<div class="alert alert-success">{{.}}</div>{{end}}
@@ -160,7 +161,7 @@ func main()  {
 ```
 
 - header.tmpl
-```gohtml
+```HTMLBars
 {{define "header"}}
 <!DOCTYPE html>
 <html>
