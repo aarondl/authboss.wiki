@@ -3,7 +3,7 @@
 Following example is work in progress, and it may not be the best practice, but it's just working!
 
 
-```
+```go
 package main
 
 import (
