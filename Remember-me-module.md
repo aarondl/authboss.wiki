@@ -1,6 +1,8 @@
 _Page under construction..._
 
-### Theft prevention
+## Theft prevention
+
+_As discussed here: https://github.com/volatiletech/authboss/issues/227_
 
 Reading this answer (https://stackoverflow.com/questions/244882/what-is-the-best-way-to-implement-remember-me-for-a-website/244907#244907) we can do something like this in authboss:
 
