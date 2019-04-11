@@ -2,11 +2,13 @@ _Page under construction..._
 
 ## Theft prevention
 
-_As discussed here: https://github.com/volatiletech/authboss/issues/227_
+_Discussed here: https://github.com/volatiletech/authboss/issues/227_.
 
 Reading this answer (https://stackoverflow.com/questions/244882/what-is-the-best-way-to-implement-remember-me-for-a-website/244907#244907) we can do something like this in authboss:
 
 > If the series is present but the token does not match, a theft is assumed. The user receives a strongly worded warning and all of the user's remembered sessions are deleted.
+
+The below code comes from https://github.com/volatiletech/authboss-sample.
 
 ```go
 func (m DBStorer) DelRememberTokens(ctx context.Context, pid string) error {
