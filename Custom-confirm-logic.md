@@ -54,3 +54,13 @@ func GetUserAuthUnconfirmedMiddleware(auth *authboss.Authboss) func(http.Handler
         return handled, nil
     })
 ```
+
+5. (optional) implement confirmation resend
+```go
+ 	confirmer := confirm.Confirm{Authboss: auth} 
+	router.HandleFunc("/resend-confirmation", func(w http.ResponseWriter, r *http.Request) {
+		user := serverutil.GetUser(r)
+		confirmer.StartConfirmation(r.Context(), user, true)
+                /* render HTML page saying an email has been sent */
+	})
+```
